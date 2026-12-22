@@ -1,0 +1,1 @@
+{"name":"persian-ocr-audit","version":"0.1.0","private":true,"scripts":{"build":"node build.mjs","check":"tsc --noEmit","test":"python -m unittest -v test_audit.py"},"dependencies":{"react":"19.2.0","react-dom":"19.2.0"},"devDependencies":{"esbuild":"0.25.12","typescript":"5.9.3","@types/react":"19.2.2","@types/react-dom":"19.2.2"}}

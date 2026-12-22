@@ -1,0 +1,6 @@
+node_modules/
+models/
+fonts/
+__pycache__/
+*.pyc
+crop.png
